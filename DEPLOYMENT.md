@@ -46,9 +46,9 @@ After deployment, verify the production URL, manifest, icons, service worker, lo
 
 ## Automatic GitHub Deployments
 
-This workspace is not currently a Git repository and has no GitHub remote, so GitHub-backed automatic deployments are not enabled here.
+GitHub-backed automatic deployments are enabled for `woodmanseebrent-ux/Blink`.
 
-If the project is later placed in a GitHub repository, connect that repository to the `blink` Vercel project in the Vercel dashboard. Prefer production deployments from `main` and preview deployments from other branches.
+Pushes to `main` deploy to production. Pushes to other branches create preview deployments.
 
 ## Roll Back A Bad Deployment
 
