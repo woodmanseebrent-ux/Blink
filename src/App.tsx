@@ -57,7 +57,7 @@ function App() {
       <main className="mx-auto flex min-h-screen w-full max-w-3xl flex-col px-4 pb-28 pt-[max(1rem,env(safe-area-inset-top))]">
         <header className="mb-4 flex items-center justify-between">
           <div>
-            <p className="text-sm font-medium text-blink-700 dark:text-teal-300">Blink</p>
+            <p className="text-sm font-medium text-blink-700 dark:text-teal-300">Blink - Brent Woodmansee</p>
             <h1 className="text-2xl font-semibold tracking-normal">Pay allocation</h1>
           </div>
           <button className="icon-button" aria-label="Settings" onClick={() => setSettingsOpen(true)}>
